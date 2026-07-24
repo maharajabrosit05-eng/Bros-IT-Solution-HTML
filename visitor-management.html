@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visitor Management | Bros IT Solutions</title>
+<meta name="description" content="Digital visitor registration and access control.">
+<link rel="icon" type="image/jpeg" href="assets/img/bros-logo.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+<link href="assets/css/global.css" rel="stylesheet">
+<link href="assets/css/components.css" rel="stylesheet">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<nav class="navbar-custom" id="mainNavbar">
+  <div class="container d-flex align-items-center justify-content-between">
+    <a href="index.html" class="navbar-brand-custom">
+      <img src="assets/img/bros-logo.jpg" alt="Logo" width="100" height="100" class="logo-img">
+      <span class="brand-text">
+        Bros <span class="dot">IT Solutions</span>
+      </span>
+    </a>
+
+    <!-- Desktop Navigation -->
+    <div class="nav-links d-none d-lg-flex">
+
+      <a href="index.html#about" class="nav-frag-link" data-frag="about">About</a>
+
+      <!-- Products Dropdown -->
+      <div class="dropdown dropdown-products-container">
+        <a class="dropdown-toggle nav-dropdown" href="#" role="button" data-dropdown="products">Products</a>
+        <div class="dropdown-menu mega-menu border-0 shadow-lg rounded-4 p-4" data-menu="products">
+          <div class="row g-3">
+
+            <div class="col-lg-6">
+              <a href="index.html#features" class="product-dropdown-card d-flex align-items-start p-3">
+                <div class="product-dropdown-icon-wrap me-3 bg-soft-blue" style="color:#f8ef3c">
+                  <i class="ri-receipt-line"></i>
+                </div>
+                <div class="product-info-text">
+                  <h6 class="fw-bold mb-1">Billing &amp; POS</h6>
+                  <p class="mb-0 small">Superfast retail billing screen with barcode support.</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-lg-6">
+              <a href="index.html#features" class="product-dropdown-card d-flex align-items-start p-3">
+                <div class="product-dropdown-icon-wrap me-3 bg-soft-green" style="color:#10b981">
+                  <i class="ri-archive-line"></i>
+                </div>
+                <div class="product-info-text">
+                  <h6 class="fw-bold mb-1">Inventory Control</h6>
+                  <p class="mb-0 small">Real-time stock tracking, variants, and expiry alerts.</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-lg-6">
+              <a href="index.html#features" class="product-dropdown-card d-flex align-items-start p-3">
+                <div class="product-dropdown-icon-wrap me-3 bg-soft-orange" style="color:#f97316">
+                  <i class="ri-calculator-line"></i>
+                </div>
+                <div class="product-info-text">
+                  <h6 class="fw-bold mb-1">GST &amp; Accounting</h6>
+                  <p class="mb-0 small">Auto-generate GST-compliant reports and digital ledgers.</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-lg-6">
+              <a href="index.html#features" class="product-dropdown-card d-flex align-items-start p-3">
+                <div class="product-dropdown-icon-wrap me-3 bg-soft-purple" style="color:#a855f7">
+                  <i class="ri-heart-line"></i>
+                </div>
+                <div class="product-info-text">
+                  <h6 class="fw-bold mb-1">CRM &amp; Loyalty</h6>
+                  <p class="mb-0 small">Build customer profiles, track dues and reward points.</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-lg-6">
+              <a href="index.html#features" class="product-dropdown-card d-flex align-items-start p-3">
+                <div class="product-dropdown-icon-wrap me-3 bg-soft-cyan" style="color:#06b6d4">
+                  <i class="ri-archive-line"></i>
+                </div>
+                <div class="product-info-text">
+                  <h6 class="fw-bold mb-1">Advanced Analytics</h6>
+                  <p class="mb-0 small">Deep business insights and visual sales performance dashboards.</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-lg-6">
+              <a href="index.html#features" class="product-dropdown-card d-flex align-items-start p-3">
+                <div class="product-dropdown-icon-wrap me-3 bg-soft-pink" style="color:#ec4899">
+                  <i class="ri-cloud-line"></i>
+                </div>
+                <div class="product-info-text">
+                  <h6 class="fw-bold mb-1">Cloud Backup &amp; Sync</h6>
+                  <p class="mb-0 small">Automated data backup with branch-to-branch synchronization.</p>
+                </div>
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Services Dropdown -->
+      <div class="dropdown dropdown-services-container">
+        <a class="dropdown-toggle nav-dropdown" href="#" role="button" data-dropdown="services">Services</a>
+        <div class="dropdown-menu mega-menu" data-menu="services">
+          <div class="row g-3">
+
+            <div class="col-lg-6">
+              <a href="services.html" class="product-dropdown-card d-flex align-items-start p-3">
+                <div class="product-dropdown-icon-wrap me-3 bg-soft-blue" style="color:#2563eb"><i class="ri-code-s-slash-line"></i></div>
+                <div class="product-info-text">
+                  <h6 class="fw-bold mb-1 product-card-title">Web Development</h6>
+                  <p class="mb-0 small product-card-desc">Modern responsive websites, business portals and custom web applications.</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-lg-6">
+              <a href="services.html" class="product-dropdown-card d-flex align-items-start p-3">
+                <div class="product-dropdown-icon-wrap me-3 bg-soft-green" style="color:#10b981"><i class="ri-smartphone-line"></i></div>
+                <div class="product-info-text">
+                  <h6 class="fw-bold mb-1 product-card-title">Mobile App Development</h6>
+                  <p class="mb-0 small product-card-desc">Native &amp; cross-platform Android and iOS mobile applications.</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-lg-6">
+              <a href="services.html" class="product-dropdown-card d-flex align-items-start p-3">
+                <div class="product-dropdown-icon-wrap me-3 bg-soft-orange" style="color:#f97316"><i class="ri-computer-line"></i></div>
+                <div class="product-info-text">
+                  <h6 class="fw-bold mb-1 product-card-title">Windows Software Development</h6>
+                  <p class="mb-0 small product-card-desc">Powerful desktop applications for retail, manufacturing and enterprises.</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-lg-6">
+              <a href="services.html" class="product-dropdown-card d-flex align-items-start p-3">
+                <div class="product-dropdown-icon-wrap me-3 bg-soft-purple" style="color:#8b5cf6"><i class="ri-building-4-line"></i></div>
+                <div class="product-info-text">
+                  <h6 class="fw-bold mb-1 product-card-title">ERP Solutions</h6>
+                  <p class="mb-0 small product-card-desc">Complete ERP software for inventory, accounts, HR and operations.</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-lg-6">
+              <a href="services.html" class="product-dropdown-card d-flex align-items-start p-3">
+                <div class="product-dropdown-icon-wrap me-3 bg-soft-yellow" style="color:#facc15"><i class="ri-file-list-3-line"></i></div>
+                <div class="product-info-text">
+                  <h6 class="fw-bold mb-1 product-card-title">Billing &amp; Inventory Software</h6>
+                  <p class="mb-0 small product-card-desc">GST billing, stock management, barcode billing and purchase tracking.</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-lg-6">
+              <a href="services.html" class="product-dropdown-card d-flex align-items-start p-3">
+                <div class="product-dropdown-icon-wrap me-3 bg-soft-cyan" style="color:#06b6d4"><i class="ri-qr-code-line"></i></div>
+                <div class="product-info-text">
+                  <h6 class="fw-bold mb-1 product-card-title">Barcode &amp; RFID Solutions</h6>
+                  <p class="mb-0 small product-card-desc">Barcode printing, RFID tagging and inventory automation solutions.</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-lg-6">
+              <a href="services.html" class="product-dropdown-card d-flex align-items-start p-3">
+                <div class="product-dropdown-icon-wrap me-3 bg-soft-red" style="color:#ef4444"><i class="ri-cpu-line"></i></div>
+                <div class="product-info-text">
+                  <h6 class="fw-bold mb-1 product-card-title">IoT Integration</h6>
+                  <p class="mb-0 small product-card-desc">Connect smart devices, sensors and industrial automation systems.</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-lg-6">
+              <a href="services.html" class="product-dropdown-card d-flex align-items-start p-3">
+                <div class="product-dropdown-icon-wrap me-3 bg-soft-pink" style="color:#ec4899"><i class="ri-printer-line"></i></div>
+                <div class="product-info-text">
+                  <h6 class="fw-bold mb-1 product-card-title">POS Hardware Solutions</h6>
+                  <p class="mb-0 small product-card-desc">Barcode scanners, receipt printers, cash drawers and POS terminals.</p>
+                </div>
+              </a>
+            </div>
+            <div class="col-lg-6">
+              <a href="services.html" class="product-dropdown-card d-flex align-items-start p-3">
+                <div class="product-dropdown-icon-wrap me-3 bg-soft-teal" style="color:#14b8a6"><i class="ri-customer-service-2-line"></i></div>
+                <div class="product-info-text">
+                  <h6 class="fw-bold mb-1 product-card-title">Annual Maintenance &amp; Technical Support</h6>
+                  <p class="mb-0 small product-card-desc">Software AMC, remote support, upgrades and on-site technical assistance.</p>
+                </div>
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <a href="index.html#industries" class="nav-frag-link" data-frag="industries">Industries</a>
+      <a href="index.html#customers" class="nav-frag-link" data-frag="customers">Customers</a>
+      <a href="tech.html" class="nav-page-link">Tech</a>
+      <a href="contact.html" class="nav-page-link">Contact</a>
+
+      <div class="dropdown position-relative dropdown-download-container">
+        <button class="btn btn-primary dropdown-toggle" data-dropdown="download">
+          <i class="ri-download-cloud-2-line me-2"></i>
+          Download
+        </button>
+        <div class="download-dropdown shadow-lg" data-menu="download" style="display:none;">
+          <a href="javascript:void(0)" class="download-item" data-download="brochure">
+            <i class="ri-file-pdf-2-fill" style="color:#dc3545"></i>
+            <span>Software Brochure</span>
+          </a>
+          <a href="https://www.ultraviewer.net/en/UltraViewer_setup_6.6_en.exe" class="download-item" target="_blank">
+            <i class="ri-computer-line" style="color:#2563eb"></i>
+            <span>UltraViewer</span>
+          </a>
+          <a href="https://anydesk.com/en/downloads/thank-you?dv=win_exe" class="download-item" target="_blank">
+            <i class="ri-remote-control-line" style="color:#ef4444"></i>
+            <span>AnyDesk</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Right Side Actions -->
+    <div class="right-side">
+      <button class="menu-btn d-lg-none" aria-label="Open menu" id="mobileMenuBtn">
+        <i class="ri-menu-3-line"></i>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-nav dropdown-products-container" id="mobileNav">
+  <a href="index.html#about" class="nav-frag-link" data-frag="about">About</a>
+
+  <div class="mobile-accordion-item">
+    <button class="mobile-accordion-header w-100 text-start d-flex justify-content-between align-items-center py-2 px-3 border-0 bg-transparent" data-mobile-dropdown="products">
+      <span>Products</span>
+      <i class="ri-arrow-down-s-line accordion-arrow"></i>
+    </button>
+    <div class="mobile-accordion-body" data-mobile-menu="products">
+      <div class="d-flex flex-column gap-2 ps-3 py-2">
+        <a href="index.html#features" class="mobile-product-item d-flex align-items-center p-2 rounded text-decoration-none">
+          <div class="product-dropdown-icon-wrap me-3 bg-soft-blue" style="color:#f8ef3c;width:36px;height:36px;min-width:36px;font-size:18px;border-radius:8px;"><i class="ri-receipt-line"></i></div>
+          <div class="fw-semibold mobile-product-title">Billing &amp; POS</div>
+        </a>
+        <a href="index.html#features" class="mobile-product-item d-flex align-items-center p-2 rounded text-decoration-none">
+          <div class="product-dropdown-icon-wrap me-3 bg-soft-green" style="color:#10b981;width:36px;height:36px;min-width:36px;font-size:18px;border-radius:8px;"><i class="ri-archive-line"></i></div>
+          <div class="fw-semibold mobile-product-title">Inventory Control</div>
+        </a>
+        <a href="index.html#features" class="mobile-product-item d-flex align-items-center p-2 rounded text-decoration-none">
+          <div class="product-dropdown-icon-wrap me-3 bg-soft-orange" style="color:#f97316;width:36px;height:36px;min-width:36px;font-size:18px;border-radius:8px;"><i class="ri-calculator-line"></i></div>
+          <div class="fw-semibold mobile-product-title">GST &amp; Accounting</div>
+        </a>
+        <a href="index.html#features" class="mobile-product-item d-flex align-items-center p-2 rounded text-decoration-none">
+          <div class="product-dropdown-icon-wrap me-3 bg-soft-purple" style="color:#a855f7;width:36px;height:36px;min-width:36px;font-size:18px;border-radius:8px;"><i class="ri-heart-line"></i></div>
+          <div class="fw-semibold mobile-product-title">CRM &amp; Loyalty</div>
+        </a>
+        <a href="index.html#features" class="mobile-product-item d-flex align-items-center p-2 rounded text-decoration-none">
+          <div class="product-dropdown-icon-wrap me-3 bg-soft-cyan" style="color:#06b6d4;width:36px;height:36px;min-width:36px;font-size:18px;border-radius:8px;"><i class="ri-archive-line"></i></div>
+          <div class="fw-semibold mobile-product-title">Advanced Analytics</div>
+        </a>
+        <a href="index.html#features" class="mobile-product-item d-flex align-items-center p-2 rounded text-decoration-none">
+          <div class="product-dropdown-icon-wrap me-3 bg-soft-pink" style="color:#ec4899;width:36px;height:36px;min-width:36px;font-size:18px;border-radius:8px;"><i class="ri-cloud-line"></i></div>
+          <div class="fw-semibold mobile-product-title">Cloud Backup &amp; Sync</div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="mobile-accordion-item">
+    <button class="mobile-accordion-header w-100 text-start d-flex justify-content-between align-items-center py-2 px-3 border-0 bg-transparent" data-mobile-dropdown="services">
+      <span>Services</span>
+      <i class="ri-arrow-down-s-line accordion-arrow"></i>
+    </button>
+    <div class="mobile-accordion-body" data-mobile-menu="services">
+      <div class="d-flex flex-column gap-2 ps-3 py-2">
+        <a href="services.html" class="mobile-product-item d-flex align-items-center p-2 rounded text-decoration-none">
+          <div class="product-dropdown-icon-wrap me-3 bg-soft-blue" style="color:#2563eb;width:36px;height:36px;min-width:36px;font-size:18px;border-radius:8px;"><i class="ri-code-s-slash-line"></i></div>
+          <div class="fw-semibold mobile-product-title">Web Development</div>
+        </a>
+        <a href="services.html" class="mobile-product-item d-flex align-items-center p-2 rounded text-decoration-none">
+          <div class="product-dropdown-icon-wrap me-3 bg-soft-green" style="color:#10b981;width:36px;height:36px;min-width:36px;font-size:18px;border-radius:8px;"><i class="ri-smartphone-line"></i></div>
+          <div class="fw-semibold mobile-product-title">Mobile App Development</div>
+        </a>
+        <a href="services.html" class="mobile-product-item d-flex align-items-center p-2 rounded text-decoration-none">
+          <div class="product-dropdown-icon-wrap me-3 bg-soft-orange" style="color:#f97316;width:36px;height:36px;min-width:36px;font-size:18px;border-radius:8px;"><i class="ri-computer-line"></i></div>
+          <div class="fw-semibold mobile-product-title">Windows Software Development</div>
+        </a>
+        <a href="services.html" class="mobile-product-item d-flex align-items-center p-2 rounded text-decoration-none">
+          <div class="product-dropdown-icon-wrap me-3 bg-soft-purple" style="color:#8b5cf6;width:36px;height:36px;min-width:36px;font-size:18px;border-radius:8px;"><i class="ri-building-4-line"></i></div>
+          <div class="fw-semibold mobile-product-title">ERP Solutions</div>
+        </a>
+        <a href="services.html" class="mobile-product-item d-flex align-items-center p-2 rounded text-decoration-none">
+          <div class="product-dropdown-icon-wrap me-3 bg-soft-yellow" style="color:#facc15;width:36px;height:36px;min-width:36px;font-size:18px;border-radius:8px;"><i class="ri-file-list-3-line"></i></div>
+          <div class="fw-semibold mobile-product-title">Billing &amp; Inventory Software</div>
+        </a>
+        <a href="services.html" class="mobile-product-item d-flex align-items-center p-2 rounded text-decoration-none">
+          <div class="product-dropdown-icon-wrap me-3 bg-soft-cyan" style="color:#06b6d4;width:36px;height:36px;min-width:36px;font-size:18px;border-radius:8px;"><i class="ri-qr-code-line"></i></div>
+          <div class="fw-semibold mobile-product-title">Barcode &amp; RFID Solutions</div>
+        </a>
+        <a href="services.html" class="mobile-product-item d-flex align-items-center p-2 rounded text-decoration-none">
+          <div class="product-dropdown-icon-wrap me-3 bg-soft-red" style="color:#ef4444;width:36px;height:36px;min-width:36px;font-size:18px;border-radius:8px;"><i class="ri-cpu-line"></i></div>
+          <div class="fw-semibold mobile-product-title">IoT Integration</div>
+        </a>
+        <a href="services.html" class="mobile-product-item d-flex align-items-center p-2 rounded text-decoration-none">
+          <div class="product-dropdown-icon-wrap me-3 bg-soft-pink" style="color:#ec4899;width:36px;height:36px;min-width:36px;font-size:18px;border-radius:8px;"><i class="ri-printer-line"></i></div>
+          <div class="fw-semibold mobile-product-title">POS Hardware Solutions</div>
+        </a>
+        <a href="services.html" class="mobile-product-item d-flex align-items-center p-2 rounded text-decoration-none">
+          <div class="product-dropdown-icon-wrap me-3 bg-soft-teal" style="color:#14b8a6;width:36px;height:36px;min-width:36px;font-size:18px;border-radius:8px;"><i class="ri-customer-service-2-line"></i></div>
+          <div class="fw-semibold mobile-product-title">Annual Maintenance &amp; Technical Support</div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <a href="index.html#industries" class="nav-frag-link" data-frag="industries">Industries</a>
+  <a href="index.html#customers" class="nav-frag-link" data-frag="customers">Customers</a>
+  <a href="tech.html" class="nav-page-link">Tech</a>
+  <a href="contact.html" class="nav-page-link">Contact</a>
+
+  <div class="mobile-accordion-item">
+    <button class="mobile-accordion-header w-100 text-start d-flex justify-content-between align-items-center py-2 px-3 border-0 bg-transparent" data-mobile-dropdown="download">
+      <span class="d-flex align-items-center gap-2"><i class="ri-download-cloud-2-line"></i> Download</span>
+      <i class="ri-arrow-down-s-line accordion-arrow"></i>
+    </button>
+    <div class="mobile-accordion-body" data-mobile-menu="download">
+      <div class="d-flex flex-column gap-2 ps-3 py-2">
+        <a href="javascript:void(0)" class="mobile-download-item d-flex align-items-center p-2 rounded text-decoration-none" data-download="brochure">
+          <i class="ri-file-pdf-2-fill me-3 mobile-download-icon" style="color:#dc3545"></i>
+          <span class="fw-semibold">Software Brochure</span>
+        </a>
+        <a href="https://www.ultraviewer.net/en/UltraViewer_setup_6.6_en.exe" target="_blank" class="mobile-download-item d-flex align-items-center p-2 rounded text-decoration-none">
+          <i class="ri-computer-line me-3 mobile-download-icon" style="color:#2563eb"></i>
+          <span class="fw-semibold">UltraViewer</span>
+        </a>
+        <a href="https://anydesk.com/en/downloads/thank-you?dv=win_exe" target="_blank" class="mobile-download-item d-flex align-items-center p-2 rounded text-decoration-none">
+          <i class="ri-remote-control-line me-3 mobile-download-icon" style="color:#ef4444"></i>
+          <span class="fw-semibold">AnyDesk</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="section py-5" style="min-height:60vh;display:flex;align-items:center;">
+  <div class="container text-center">
+    <div class="mb-4" style="font-size:56px;color:var(--blue,#2563EB);"><i class="ri-user-star-line"></i></div>
+    <span class="eyebrow">Industry Solution</span>
+    <h2 class="section-title mt-2">Visitor Management</h2>
+    <p class="section-sub mx-auto">
+      A dedicated Visitor Management solution page is on its way. In the meantime, our POS platform already covers
+      billing, inventory, GST and reporting for this industry — reach out and we'll walk you through it.
+    </p>
+    <div class="d-flex gap-3 justify-content-center flex-wrap mt-4">
+      <a href="contact.html" class="btn btn-primary btn-lg rounded-pill px-4">Contact Us</a>
+      <a href="index.html" class="btn btn-outline-secondary btn-lg rounded-pill px-4">Back to Home</a>
+    </div>
+  </div>
+</section>
+
+<a href="https://wa.me/9363617197" target="_blank" class="chat-button">
+  <img src="assets/img/w.png" alt="WhatsApp" class="whatsapp-logo">
+  <span>Chat with us</span>
+</a>
+
+<button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">
+  <i class="ri-arrow-up-wide-line"></i>
+</button>
+
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

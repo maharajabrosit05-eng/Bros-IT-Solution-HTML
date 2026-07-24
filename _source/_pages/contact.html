@@ -1,0 +1,131 @@
+<section class="contact-section py-5 mt-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-xl-9 col-lg-10 col-md-11">
+        <div class="card contact-card border-0">
+          <div class="row g-0">
+
+            <!-- Left Side -->
+            <div class="col-lg-5 contact-info text-white">
+              <h2 class="fw-bold mb-3">Contact Bros IT Solutions</h2>
+              <p class="mb-5 opacity-75">Tell us about your business. Our experts will contact you shortly and help you choose the best billing software.</p>
+
+              <div class="contact-item mb-4">
+                <h6 class="fw-bold"><i class="ri-phone-fill me-2"></i>Phone</h6>
+                <p class="mb-0">+91 93636 17197</p>
+                <p class="mb-0">+91 96001 51940</p>
+                <p class="mb-0">+91 99403 01367</p>
+              </div>
+
+              <div class="contact-item mb-4">
+                <h6 class="fw-bold"><i class="ri-mail-fill me-2"></i>Email</h6>
+                <p class="mb-0">sales@brositsolutions.com</p>
+                <p class="mb-0">info@brositsolutions.com</p>
+              </div>
+
+              <div class="contact-item mb-4">
+                <h6 class="fw-bold"><i class="ri-map-pin-fill me-2"></i>Address</h6>
+                <p class="mb-0">Chennai, Tamil Nadu, India - 600 049.</p>
+              </div>
+
+              <div class="contact-item">
+                <h6 class="fw-bold"><i class="ri-time-fill me-2"></i>Working Hours</h6>
+                <p class="mb-0">Monday - Saturday<br>9:00 AM - 7:00 PM</p>
+              </div>
+            </div>
+
+            <!-- Right Side -->
+            <div class="col-lg-7 bg-white p-5">
+              <h2 class="fw-bold mb-2">Request a Demo</h2>
+              <p class="text-muted mb-4">Fill in the details below and our team will contact you.</p>
+
+              <form id="contactForm">
+                <div class="row">
+                  <div class="col-md-6 mb-3">
+                    <label class="form-label fw-semibold">Full Name *</label>
+                    <input type="text" class="form-control" placeholder="Enter your name" maxlength="40" required
+                      oninput="this.value=this.value.replace(/[^a-zA-Z ]/g,'')">
+                  </div>
+
+                  <div class="col-md-6 mb-3">
+                    <label class="form-label fw-semibold">Company Name</label>
+                    <input type="text" class="form-control" placeholder="Company Name">
+                  </div>
+
+                  <div class="col-md-6 mb-3">
+                    <label class="form-label fw-semibold">Mobile Number *</label>
+                    <input type="tel" class="form-control" placeholder="9876543210" maxlength="10" inputmode="numeric" required
+                      oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+                  </div>
+
+                  <div class="col-md-6 mb-3">
+                    <label class="form-label fw-semibold">Email Address *</label>
+                    <input type="email" class="form-control" placeholder="example@gmail.com" required>
+                  </div>
+
+                  <div class="col-md-6 mb-3">
+                    <label class="form-label fw-semibold">Business Type</label>
+                    <select class="form-select">
+                      <option selected>Select Business</option>
+                      <option>Retail Store</option>
+                      <option>Mobile Store</option>
+                      <option>Restaurant POS</option>
+                      <option>Textile Shop</option>
+                      <option>Bakery</option>
+                      <option>Supermarket</option>
+                      <option>Medical Shop</option>
+                      <option>Jewellery Shop</option>
+                      <option>Electronics</option>
+                      <option>Footwear</option>
+                      <option>Gift Shop</option>
+                      <option>Hardware</option>
+                    </select>
+                  </div>
+
+                  <div class="col-md-6 mb-3">
+                    <label class="form-label fw-semibold">Number of Branches</label>
+                    <input type="number" class="form-control" min="1" placeholder="1">
+                  </div>
+
+                  <div class="col-12 mb-3">
+                    <label class="form-label fw-semibold">City</label>
+                    <input type="text" class="form-control" placeholder="Enter your city"
+                      oninput="this.value=this.value.replace(/[^a-zA-Z ]/g,'')">
+                  </div>
+
+                  <div class="col-12 mb-4">
+                    <label class="form-label fw-semibold">Message</label>
+                    <textarea class="form-control" rows="5" placeholder="Tell us about your requirements..."></textarea>
+                  </div>
+
+                  <div class="col-12 mb-4">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="agree" required>
+                      <label class="form-check-label" for="agree">I agree to be contacted by Bros IT Solutions.</label>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <button type="submit" class="btn submit-btn" id="contactSubmitBtn">
+                      <span>Submit Request</span>
+                      <i class="ri-arrow-right-line arrow-icon" id="contactArrowIcon"></i>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  document.getElementById('contactSubmitBtn').addEventListener('click', function () {
+    var icon = document.getElementById('contactArrowIcon');
+    icon.classList.add('animate');
+    setTimeout(function () { icon.classList.remove('animate'); }, 600);
+  });
+</script>
